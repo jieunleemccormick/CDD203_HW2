@@ -1,8 +1,6 @@
-# CDD203_HW2
+## Homework 2: Chemical Information Q&A Agent
 
-# Homework 2: Chemical Information Q&A Agent
-
-**Group Members:** Jieun Lee, [Partner 2], [Partner 3]
+**Group Members:** Olivia Lu, Jieun Lee, Srish Maulik, Kavin Varadharajulu 
 
 ## Setup
 
