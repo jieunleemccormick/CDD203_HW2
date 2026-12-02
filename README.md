@@ -1,4 +1,4 @@
-## Homework 2: Chemical Information Q&A Agent
+## Homework 2: Building a Q&A Agent for Chemicals Using SMILES Codes
 
 **Group Members:** Olivia Lu, Jieun Lee, Srish Maulik, Kavin Varadharajulu 
 
